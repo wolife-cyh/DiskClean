@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn compile *)",
+      "Bash(java -version)",
+      "Bash(where java *)",
+      "Read(//c/Program Files/JetBrains/**)",
+      "Bash(javac -encoding UTF-8 -d /tmp/out src/main/java/com/diskcleaner/core/DiskScanner.java src/main/java/com/diskcleaner/model/CleanCategory.java src/main/java/com/diskcleaner/model/ScanItem.java src/main/java/com/diskcleaner/core/CleanupManager.java src/main/java/com/diskcleaner/core/LargeFileFinder.java)",
+      "Bash(javac -encoding UTF-8 -cp /tmp/out -d /tmp/out2 src/main/java/com/diskcleaner/ui/CategoryCard.java src/main/java/com/diskcleaner/ui/LargeFilePanel.java src/main/java/com/diskcleaner/ui/ResultDialog.java src/main/java/com/diskcleaner/ui/MainWindow.java)",
+      "Bash(javac -encoding UTF-8 -cp /tmp/out:/tmp/out2 -d /tmp/out3 src/main/java/com/diskcleaner/Main.java)",
+      "Bash(where mvn *)",
+      "Read(//c/Program Files/**)",
+      "Read(//c//**)",
+      "Bash(dir \"C:\\\\Program Files\\\\apache-maven*\")",
+      "Bash(dir \"C:\\\\develop\\\\apache-maven*\")",
+      "Bash(dir \"C:\\\\tools\\\\apache-maven*\")"
+    ]
+  }
+}
